@@ -11,7 +11,7 @@ Write a full blog post, show it, and send it to the user's WordPress site as a d
 
 1. **Find the site.** Call `list_accounts` and find the WordPress accounts. `get_account` names the site. If there is none, use the `connect-social-accounts` skill first.
 2. **Agree the brief.** Ask for anything missing: topic, reader, key points, length, and any links or facts to include. Use only facts the user gives you or that are in their source. Follow the user's voice guide if there is one (see `brand-voice`).
-3. **Write the post.** Write the body in simple formatting: `## ` headings, `- ` lists, `> ` quotes, `**bold**`, `*italic*`, `[links](https://...)`, `---` dividers, code blocks and tables. Raw HTML is kept as it is. The body can be up to 200,000 characters.
+3. **Write the post.** Write the body in simple formatting: `## ` headings, `- ` lists, `> ` quotes, `**bold**`, `*italic*`, Markdown links, `---` dividers, code samples and tables. Raw HTML is kept as it is. The body can be up to 200,000 characters.
 4. **Set the details.** Write:
    - **title** (required, up to 200 characters)
    - **excerpt** (optional, up to 1,000 characters)

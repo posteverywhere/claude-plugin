@@ -4,12 +4,12 @@
     "name": "PostEverywhere",
     "url": "https://posteverywhere.ai"
   },
-  "description": "Schedule and publish social media posts from Claude with PostEverywhere.",
+  "description": "Run your social media from a conversation with Claude.",
   "plugins": [
     {
       "name": "posteverywhere",
       "source": "./",
-      "description": "Write, schedule and publish social media posts to 13 platforms from Claude, then see how they performed. No API key, nothing to install."
+      "description": "Tell Claude what you want to share. It writes a post to suit each of 13 platforms, shows you the drafts, publishes or schedules the ones you approve, and tells you what worked."
     }
   ]
 }

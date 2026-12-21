@@ -25,7 +25,7 @@ Instagram, Facebook, LinkedIn, X, YouTube, TikTok, Threads, Pinterest and Google
 
 Bluesky, Telegram, Discord and WordPress connect in the PostEverywhere app, not in the conversation. Never ask the user for a password, app password, bot token or webhook link, and never accept one in the chat.
 
-1. Send the user to app.posteverywhere.ai/accounts and tell them to click Add on the platform.
+1. Send the user to the Accounts page in the PostEverywhere app and tell them to click Add Account on the platform.
 2. Tell them what the app will ask for, so they can get it ready:
    - **Bluesky:** their handle and an app password from Bluesky Settings, App Passwords. Never the main password.
    - **Telegram:** a bot token from @BotFather, and the channel. The bot must be an admin of the channel.
@@ -35,8 +35,8 @@ Bluesky, Telegram, Discord and WordPress connect in the PostEverywhere app, not 
 
 ## When an account stops working
 
-Call `create_reconnect_link` with the `account_id` and give the user the link. For Bluesky, Telegram, Discord and WordPress, send them to app.posteverywhere.ai/accounts to reconnect the account there.
+Call `create_reconnect_link` with the `account_id` and give the user the link. For Bluesky, Telegram, Discord and WordPress, send them to the Accounts page in the PostEverywhere app to reconnect the account there.
 
 ## Plan limits
 
-Each plan includes a number of accounts. If connecting fails because the limit is reached, tell the user plainly. They can remove an account they no longer use, or change their plan at app.posteverywhere.ai.
+Each plan includes a number of accounts. If connecting fails because the limit is reached, tell the user plainly. They can remove an account they no longer use, or change their plan in the PostEverywhere app.

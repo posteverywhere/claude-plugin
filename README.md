@@ -1,79 +1,84 @@
 # PostEverywhere for Claude
 
-Write, schedule and publish social media posts from a conversation with Claude. PostEverywhere posts to Instagram, TikTok, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Bluesky, Telegram, Discord, WordPress and [Google Business Profile](https://posteverywhere.ai/google-business-profile) from one place, and shows you how your posts performed.
+**Your social media, run from a conversation.**
 
-## What you can ask Claude
+Tell Claude what you want to share. It writes a version that suits each platform, shows you every draft, and publishes or schedules the ones you approve, on 13 platforms at once. Then it tells you what worked, so the next post is better.
 
-- "Post this announcement to LinkedIn and X tomorrow at 9am."
-- "Turn this blog post into a week of posts for Instagram, Threads and Bluesky."
-- "What did I post last week, and which post did best?"
-- "Why didn't my TikTok post go out? Fix it."
-- "Connect my YouTube channel."
+No copying between tabs. No rewriting the same caption five times. Nothing goes live without your say-so.
 
-## What's included
+**Works with:** Instagram, TikTok, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Bluesky, Telegram, Discord, WordPress and [Google Business Profile](https://posteverywhere.ai/google-business-profile).
 
-**The PostEverywhere connector** (`https://mcp.posteverywhere.ai/claude`) gives Claude tools to list your workspaces and accounts, create and schedule posts, upload media, find music for Instagram Reels, manage campaigns, approvals and webhooks, read your Brand Kit, read analytics and account insights, find the best times to post, and retry failed posts. You sign in to your PostEverywhere account the first time you use it. No API key, nothing to install.
+## Try saying
 
-**Skills** that teach Claude how to use those tools well:
+- "Announce our new opening hours everywhere, tomorrow at 9am."
+- "Turn this blog post into a week of posts for Instagram, Threads and LinkedIn."
+- "Plan next month's content around our spring sale."
+- "Post this video as a TikTok, a Reel and a YouTube Short, with a different caption for each."
+- "Which posts did best last month, and what should I do more of?"
+- "Why didn't my TikTok go out? Fix it."
+
+## What you can do
+
+**Post everywhere, properly.** One idea becomes a post shaped for each platform: the right length, format, title and hashtags. Schedule it, add it to your posting queue, or publish it now.
+
+**Fill your calendar in one sitting.** Plan a week or a month of posts, map out a product launch, or bring back your best past posts.
+
+**Get more from what you already made.** Turn an article, a transcript or your notes into a set of posts, an X thread, an X Article or a WordPress blog post.
+
+**Sound like yourself.** Claude reads your Brand Kit and your past posts, and writes in your voice.
+
+**Know what is working.** Ask for your best posts, your best times to post, or a short weekly report ready to paste into an email.
+
+**Stay in control.** Send drafts for approval, keep each client's accounts apart, and find and fix any post that failed.
+
+## Getting started
+
+1. Add PostEverywhere from the plugin directory in Claude.
+2. Sign in to PostEverywhere when Claude asks. There is no API key to copy.
+3. Say what you want to post.
+
+You need a PostEverywhere account with a plan or an active free trial. [Start at PostEverywhere](https://posteverywhere.ai). If a social account isn't connected yet, Claude gives you a link to connect it.
+
+## Skills
 
 | Skill | What it does |
 |---|---|
 | `schedule-social-posts` | Writes a post for each platform's rules, shows you a draft, and schedules or publishes it after you confirm |
 | `plan-content-calendar` | Plans a week or month of posts around a goal and creates them as drafts for review |
-| `review-post-performance` | Summarises how your posts performed and suggests what to try next |
-| `fix-failed-posts` | Finds posts that failed, explains why, fixes the cause and retries |
-| `connect-social-accounts` | Connects a new social account or reconnects one that stopped working |
 | `repurpose-content` | Turns a blog post, article, transcript or notes into a set of posts for each platform |
-| `brand-voice` | Learns how you write from your published posts and writes a short voice guide for you to confirm |
-| `launch-announcement` | Plans a launch, event or offer as a multi-day campaign: teaser, launch day, reminder and last call |
 | `cross-post-video` | Posts one video to TikTok, Instagram Reels, YouTube Shorts, LinkedIn and Facebook Reels, with a caption for each |
-| `recycle-top-posts` | Finds your best past posts and schedules fresh versions of them, spaced out |
-| `approval-workflow` | Saves posts as drafts for review, makes the changes asked for, and schedules them after approval |
-| `weekly-report` | Writes a short weekly or monthly report, ready to paste into an email |
-| `agency-clients` | Keeps each client's accounts and posts apart, and confirms the client before every action |
+| `launch-announcement` | Plans a launch, event or offer as a multi-day campaign: teaser, launch day, reminder and last call |
 | `write-x-thread-or-article` | Writes an X thread or a long-form X Article (X Premium) |
 | `write-blog-post` | Writes a WordPress blog post with a title, tags, categories and images, as a draft or live |
-
-Claude always shows you a post before it goes live. Nothing is published to your accounts unless you ask for it.
+| `brand-voice` | Learns how you write from your published posts and writes a short voice guide for you to confirm |
+| `review-post-performance` | Summarises how your posts performed and suggests what to try next |
+| `weekly-report` | Writes a short weekly or monthly report, ready to paste into an email |
+| `recycle-top-posts` | Finds your best past posts and schedules fresh versions of them, spaced out |
+| `fix-failed-posts` | Finds posts that failed, explains why, fixes the cause and retries |
+| `approval-workflow` | Saves posts as drafts for review, makes the changes asked for, and schedules them after approval |
+| `agency-clients` | Keeps each client's accounts and posts apart, and confirms the client before every action |
+| `connect-social-accounts` | Connects a new social account or reconnects one that stopped working |
 
 ## What the connector's tools can do
 
-Some tools only read. Others change things in your PostEverywhere account or on your social accounts. In plain words, the tools can:
+The plugin connects Claude to PostEverywhere's own server. Some of its tools only read. Others change things in your PostEverywhere account or on your social accounts. In plain words, the tools can:
 
-- **Publish and send.** Publish a post now, schedule it, or send it as a draft to Instagram, TikTok, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Bluesky, Telegram, Discord, WordPress and Google Business Profile (`create_post`, `bulk_create_posts`, `schedule_post`, `update_post`, `approve_post`). Retry a post that failed, which publishes it again (`retry_failed_post`, `retry_failed_posts`).
+- **Publish and send.** Publish a post now, schedule it, or save it as a draft, on any platform listed above (`create_post`, `bulk_create_posts`, `schedule_post`, `update_post`, `approve_post`). Retry a post that failed, which publishes it again (`retry_failed_post`, `retry_failed_posts`).
 - **Change.** Edit a post or a campaign (`update_post`, `update_campaign`), make a campaign (`create_campaign`), or send a post waiting for review back to its author with a note (`request_post_changes`).
 - **Delete.** Delete a post, a file from your media library, a campaign or a webhook (`delete_post`, `delete_media`, `delete_campaign`, `delete_webhook`). Deleting a post in PostEverywhere does not remove a post that is already live on a social platform.
 - **Send data to an address you give.** A webhook sends a short message about your posts (for example "published" or "failed") to a web address you choose (`create_webhook`, `update_webhook`, `test_webhook`).
-- **Change access.** Make a link for you to connect or reconnect a social account yourself, on the platform's own sign-in page (`create_connect_link`, `create_reconnect_link`). Bluesky, Telegram, Discord and WordPress connect in the PostEverywhere app; the connector never asks for or takes a password, app password or token.
+- **Change access.** Make a link for you to connect or reconnect a social account yourself, on the platform's own sign-in page (`create_connect_link`, `create_reconnect_link`). Bluesky, Telegram, Discord and WordPress connect in the PostEverywhere app. The connector never asks for or takes a password, app password or token.
 - **Use AI credits.** Write a caption with AI, which uses credits from your PostEverywhere plan (`generate_caption`).
-- **Add files.** Upload a file or a file from a web link to your media library (`create_media_upload`, `complete_media_upload`, `upload_media_from_url`).
+- **Add files.** Upload a file, or a file from a web link, to your media library (`create_media_upload`, `complete_media_upload`, `upload_media_from_url`).
 
 The tools cannot take payments, change your PostEverywhere plan or billing, or delete your account. The skills tell Claude to show you the posts, accounts and times, and to ask you to confirm, before it publishes, schedules, retries or deletes anything.
 
-## Install
-
-- **Claude (claude.ai, desktop, mobile, Cowork):** Customize > Plugins > Add > Add marketplace, then enter `posteverywhere/claude-plugin`.
-- **Claude Code:** `/plugin marketplace add posteverywhere/claude-plugin`, then `/plugin install posteverywhere@posteverywhere`.
-- **Cursor:** install PostEverywhere from the Cursor Marketplace, or add this repository as a plugin.
-- **Gemini CLI and other agents that read Agent Skills** (Codex, GitHub Copilot and more): add this repository the way your tool's own documentation describes.
-
-The first time you use it, sign in to PostEverywhere to connect.
-
-## Requirements
-
-- A PostEverywhere account with a plan or an active free trial. Start at [posteverywhere.ai](https://posteverywhere.ai).
-- The social accounts you want to post to, connected in PostEverywhere. Claude can give you a link to connect them.
-
 ## Data and privacy
 
-The plugin contains only instructions (skills) and the address of the PostEverywhere connector. It runs no code on your computer.
+The plugin contains only written instructions (skills) and the address of the PostEverywhere connector. It runs no code on your computer.
 
-When you use it, Claude sends the text, links and media you ask to post, and your requests to list or change posts, to PostEverywhere at `mcp.posteverywhere.ai`, over HTTPS, signed in as you. PostEverywhere publishes to the social platforms you choose, only when you ask. Read the [privacy policy](https://posteverywhere.ai/privacy) and [terms](https://posteverywhere.ai/terms).
+When you use it, Claude sends the text, links and media you ask to post, and your requests to list or change posts, to PostEverywhere over an encrypted connection, signed in as you. PostEverywhere publishes to the social platforms you choose, only when you ask. Read the [privacy policy](https://posteverywhere.ai/privacy) and the [terms](https://posteverywhere.ai/terms).
 
 ## Support
 
-Email support@posteverywhere.ai, or read the documentation at [posteverywhere.ai/docs](https://posteverywhere.ai/docs).
-
-## License
-
-MIT. See [LICENSE](LICENSE).
+Read the [PostEverywhere documentation](https://posteverywhere.ai/docs), or write to us from the Support button in the app.

@@ -1,8 +1,8 @@
 {
   "name": "posteverywhere",
   "displayName": "PostEverywhere",
-  "version": "1.1.10",
-  "description": "Write, schedule and publish social media posts to Instagram, TikTok, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Bluesky, Telegram, Discord, WordPress and Google Business Profile from a conversation, then see how they performed. Its tools can publish and schedule posts, delete posts, media, campaigns and webhooks, send post updates to a webhook address you choose, make links to connect accounts and use AI credits, always after you confirm.",
+  "version": "1.2.0",
+  "description": "Run your social media from a conversation. Tell Claude what you want to share and it writes a post to suit each platform, shows you the drafts, then publishes or schedules the ones you approve to Instagram, TikTok, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Bluesky, Telegram, Discord, WordPress and Google Business Profile. Plan a month of content, turn one article into a week of posts, fix posts that failed, and find out what worked. Nothing goes live without your say-so. Its tools can publish, schedule and delete posts, delete media, campaigns and webhooks, send post updates to a webhook address you choose, make links to connect accounts, and use AI credits.",
   "author": {
     "name": "PostEverywhere Ltd",
     "url": "https://posteverywhere.ai"

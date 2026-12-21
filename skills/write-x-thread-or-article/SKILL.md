@@ -28,7 +28,7 @@ A **thread** is a chain of short posts, each a reply to the one before. An **X A
 ## Write an X Article
 
 1. **Check the limits.** X Premium accounts only. Title up to 100 characters. Body up to 25,000 characters. Each X account can publish 2 articles in 24 hours.
-2. **Write the body** in simple formatting: `# ` headings, `- ` lists, `> ` quotes, `**bold**`, `*italic*`, `[links](https://...)`, `---` dividers, code blocks and tables. A line that is only an X post link embeds that post.
+2. **Write the body** in simple formatting: `# ` headings, `- ` lists, `> ` quotes, `**bold**`, `*italic*`, Markdown links, `---` dividers, code samples and tables. A line that is only an X post link embeds that post.
 3. **Images (optional).** Up to 5 images, no video. Upload each with `upload_media_from_url`. The first image is the cover (2000 x 800 looks best). Place others in the body with a line like `![caption](image:2)`, or they go at the end.
 4. **Show the draft.** Show the title, the body and which images go where. Ask the user to confirm.
 5. **Create it.** Call `create_post` with only X `account_ids`, `content` set to the body, `media_ids` if any, `draft: true`, and `platform_content`:

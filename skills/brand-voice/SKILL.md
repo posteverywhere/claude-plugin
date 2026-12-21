@@ -24,7 +24,7 @@ Read the user's own published posts, describe how they write, and use that descr
 5. **Show examples.** Quote two or three of their posts that show the voice best.
 6. **Confirm.** Ask the user to correct anything that is wrong. Update the guide until they agree.
 7. **Use it.** Apply the guide to every post you write in this conversation, including with the other PostEverywhere skills.
-8. **Keep it.** The connector can read the Brand Kit but can't save to it. Tell the user they can paste the guide into the voice part of their Brand Kit at app.posteverywhere.ai/brand, so `get_brand` returns it next time. They can also save it as a project instruction or a saved note.
+8. **Keep it.** The connector can read the Brand Kit but can't save to it. Tell the user they can paste the guide into the voice part of the Brand Kit page in the PostEverywhere app, so `get_brand` returns it next time. They can also save it as a project instruction or a saved note.
 
 ## Be careful
 
