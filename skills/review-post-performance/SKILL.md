@@ -11,7 +11,7 @@ Give the user a short, honest read of how their posts performed, and one or two 
 
 1. **Pick the period.** Default to the last 30 days. Call `get_analytics_summary` with `period` (`week`, `month`, or `all`), or with `from` and `to` dates.
 2. **Find the posts.** Call `list_posts_advanced` with `status: "published"` and `published_after` for the same period, sorted by `published_at`.
-3. **Look closer where it matters.** For the best and worst few posts, call `get_post_results` to see each platform's outcome and link.
+3. **Look closer where it matters.** For the best and worst few posts, call `get_post_results` to see each platform's outcome and link. For one account's followers, reach, views and audience, call `get_account_insights` with its `account_id`. To suggest when to post, call `get_best_times`.
 4. **Write the report.** Keep it short:
    - Totals for the period: posts published and engagement, from the summary.
    - The best posts and what they have in common (format, topic, platform, time of day).

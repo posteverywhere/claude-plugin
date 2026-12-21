@@ -14,7 +14,7 @@ Upload the video once, write a caption for each platform, and pick the right for
 3. **Pick the accounts.** Call `list_accounts`. Use the accounts the user named, or every healthy account on a video platform. Skip any account that can't post and say why.
 4. **Write a caption for each platform.** Put a general caption in `content`, and set each platform's own in `platform_content`:
    - **TikTok:** `{"tiktok": {"content": "..."}}`. Short, hook first, hashtags at the end.
-   - **Instagram Reels:** `{"instagram": {"content": "...", "contentType": "Reels"}}`. Hashtags at the end.
+   - **Instagram Reels:** `{"instagram": {"content": "...", "contentType": "Reels"}}`. Hashtags at the end. If the user wants music, call `search_instagram_audio` for the Instagram account, let them pick a track, and add it as `"settings": {"audio": {"audioId": "<audio_id>"}}`.
    - **YouTube Shorts:** `{"youtube": {"content": "<description>", "contentType": "Short", "settings": {"title": "<title>"}}}`. The title is up to 100 characters, and YouTube doesn't allow `<` or `>`. Put what the video is about in the first two lines of the description. For a normal YouTube video, use `"contentType": "Video"`.
    - **LinkedIn:** `{"linkedin": {"content": "..."}}`. A first line that earns the click, short paragraphs.
    - **Facebook Reels:** `{"facebook": {"content": "...", "contentType": "Reels"}}`.
