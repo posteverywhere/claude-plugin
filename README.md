@@ -44,8 +44,8 @@ Some tools only read. Others change things in your PostEverywhere account or on 
 - **Change.** Edit a post or a campaign (`update_post`, `update_campaign`), make a campaign (`create_campaign`), or send a post waiting for review back to its author with a note (`request_post_changes`).
 - **Delete.** Delete a post, a file from your media library, a campaign or a webhook (`delete_post`, `delete_media`, `delete_campaign`, `delete_webhook`). Deleting a post in PostEverywhere does not remove a post that is already live on a social platform.
 - **Send data to an address you give.** A webhook sends a short message about your posts (for example "published" or "failed") to a web address you choose (`create_webhook`, `update_webhook`, `test_webhook`).
-- **Change access.** Connect a Bluesky, Telegram, Discord or WordPress account with the app password, bot token or webhook link you give (never your main password) (`connect_credential_account`), or make a link for you to connect or reconnect an account yourself (`create_connect_link`, `create_reconnect_link`).
-- **Use AI credits.** Make an image or a caption with AI, which uses credits from your PostEverywhere plan (`generate_image`, `generate_caption`).
+- **Change access.** Make a link for you to connect or reconnect a social account yourself, on the platform's own sign-in page (`create_connect_link`, `create_reconnect_link`). Bluesky, Telegram, Discord and WordPress connect in the PostEverywhere app; the connector never asks for or takes a password, app password or token.
+- **Use AI credits.** Write a caption with AI, which uses credits from your PostEverywhere plan (`generate_caption`).
 - **Add files.** Upload a file or a file from a web link to your media library (`create_media_upload`, `complete_media_upload`, `upload_media_from_url`).
 
 The tools cannot take payments, change your PostEverywhere plan or billing, or delete your account. The skills tell Claude to show you the posts, accounts and times, and to ask you to confirm, before it publishes, schedules, retries or deletes anything.
@@ -55,8 +55,7 @@ The tools cannot take payments, change your PostEverywhere plan or billing, or d
 - **Claude (claude.ai, desktop, mobile, Cowork):** Customize > Plugins > Add > Add marketplace, then enter `posteverywhere/claude-plugin`.
 - **Claude Code:** `/plugin marketplace add posteverywhere/claude-plugin`, then `/plugin install posteverywhere@posteverywhere`.
 - **Cursor:** install PostEverywhere from the Cursor Marketplace, or add this repository as a plugin.
-- **Gemini CLI:** `gemini extensions install https://github.com/posteverywhere/claude-plugin`.
-- **Other agents that read Agent Skills** (Codex, GitHub Copilot and more): `npx skills add posteverywhere/claude-plugin`.
+- **Gemini CLI and other agents that read Agent Skills** (Codex, GitHub Copilot and more): add this repository the way your tool's own documentation describes.
 
 The first time you use it, sign in to PostEverywhere to connect.
 

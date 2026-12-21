@@ -21,18 +21,21 @@ Instagram, Facebook, LinkedIn, X, YouTube, TikTok, Threads, Pinterest and Google
    - **Google Business Profile:** sign in with the Google account that owns or manages the business. If it manages several businesses, they choose which ones to add. Each business becomes its own account.
 4. After they finish, call `list_accounts` to confirm the account appears.
 
-## Platforms that use a key or password
+## Platforms that use a key or token
 
-These connect directly in the conversation with `connect_credential_account`. The user gives you the values; never guess them.
+Bluesky, Telegram, Discord and WordPress connect in the PostEverywhere app, not in the conversation. Never ask the user for a password, app password, bot token or webhook link, and never accept one in the chat.
 
-- **Bluesky:** `handle` and an `app_password` from Bluesky Settings, App Passwords. Never the main password.
-- **Telegram:** a `bot_token` from @BotFather, and the `channel` (@username or chat id). The bot must be an admin of the channel.
-- **Discord:** a `webhook_url` from Server Settings, Integrations, Webhooks.
-- **WordPress** (self-hosted, WordPress 5.6 or newer): `site_url`, `username`, and an `app_password` from Users, Profile, Application Passwords. Never the login password.
+1. Send the user to app.posteverywhere.ai/accounts and tell them to click Add on the platform.
+2. Tell them what the app will ask for, so they can get it ready:
+   - **Bluesky:** their handle and an app password from Bluesky Settings, App Passwords. Never the main password.
+   - **Telegram:** a bot token from @BotFather, and the channel. The bot must be an admin of the channel.
+   - **Discord:** a webhook link from Server Settings, Integrations, Webhooks.
+   - **WordPress** (self-hosted, WordPress 5.6 or newer): the site address, the username and an application password from Users, Profile, Application Passwords. Never the login password.
+3. After they finish, call `list_accounts` to confirm the account appears.
 
 ## When an account stops working
 
-Call `create_reconnect_link` with the `account_id` and give the user the link. For key and password platforms, call `connect_credential_account` again with new values.
+Call `create_reconnect_link` with the `account_id` and give the user the link. For Bluesky, Telegram, Discord and WordPress, send them to app.posteverywhere.ai/accounts to reconnect the account there.
 
 ## Plan limits
 
